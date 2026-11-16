@@ -1,5 +1,5 @@
 {
-  "name": "komodor-agents",
+  "name": "komodor-kaops",
   "version": "0.1.0",
   "description": "Connects Claude Code to the Komodor agent platform MCP server",
   "author": { "name": "Komodor", "url": "https://komodor.com" },

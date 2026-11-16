@@ -1,5 +1,5 @@
 {
-  "name": "komodor-agents",
+  "name": "komodor-kaops",
   "version": "0.1.0",
   "description": "Connects Codex to the Komodor agent platform MCP server",
   "skills": "./skills/",
@@ -10,7 +10,7 @@
   },
   "license": "Apache-2.0",
   "interface": {
-    "displayName": "Komodor agents",
+    "displayName": "Komodor KAOPS",
     "shortDescription": "Drive the Komodor agent platform from Codex.",
     "developerName": "Komodor",
     "category": "Developer Tools",

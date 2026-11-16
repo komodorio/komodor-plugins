@@ -6,29 +6,29 @@ own through the server's `list_agentops_skills` and `load_agentops_skill` tools.
 
 | Plugin | What it adds |
 |---|---|
-| `komodor-agents` | The `komodor` MCP server, signed in with your Komodor account (OAuth) |
+| `komodor-kaops` | The `komodor` MCP server, signed in with your Komodor account (OAuth) |
 
 ## Claude Code
 
 ```bash
 claude plugin marketplace add komodorio/komodor-plugins
-claude plugin install komodor-agents@komodor
+claude plugin install komodor-kaops@komodor
 ```
 
-Then run `/mcp` in a session, pick `plugin:komodor-agents:komodor` and sign in.
+Then run `/mcp` in a session, pick `plugin:komodor-kaops:komodor` and sign in.
 
 The server URL defaults to `https://agentops.komodor.com/internal/mcp`. To use another one, pass it
-at install or change it later with `/plugin configure komodor-agents@komodor`:
+at install or change it later with `/plugin configure komodor-kaops@komodor`:
 
 ```bash
-claude plugin install komodor-agents@komodor --config mcp_url=https://<your-host>/internal/mcp
+claude plugin install komodor-kaops@komodor --config mcp_url=https://<your-host>/internal/mcp
 ```
 
 ## Codex
 
 ```bash
 codex plugin marketplace add komodorio/komodor-plugins
-codex plugin add komodor-agents@komodor
+codex plugin add komodor-kaops@komodor
 codex mcp login komodor
 ```
 

@@ -1,5 +1,5 @@
 ---
-name: komodor-agents
+name: komodor-kaops
 description: Load this first, before any komodor MCP tool call and before asking the user anything, whenever a request concerns their agents or the Komodor agent platform (also called AgentOps or KAOP) - for example "improve my agent", "why did my agent fail", "create an agent". Covers creating, deploying, invoking, debugging, evaluating and improving agents, and their runs, workflows, automations, guardrails, budgets, credentials, MCP gateway, knowledge base, memory and Slack channels. It says which komodor MCP guide to load for the task.
 ---
 

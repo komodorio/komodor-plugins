@@ -4,8 +4,8 @@
   "metadata": { "description": "Komodor plugins for coding agents" },
   "plugins": [
     {
-      "name": "komodor-agents",
-      "source": "./plugins/komodor-agents",
+      "name": "komodor-kaops",
+      "source": "./plugins/komodor-kaops",
       "description": "Connects your coding agent to the Komodor agent platform MCP server"
     }
   ]

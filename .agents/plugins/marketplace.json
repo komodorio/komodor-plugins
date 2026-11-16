@@ -3,8 +3,8 @@
   "interface": { "displayName": "Komodor" },
   "plugins": [
     {
-      "name": "komodor-agents",
-      "source": { "source": "local", "path": "./plugins/komodor-agents" },
+      "name": "komodor-kaops",
+      "source": { "source": "local", "path": "./plugins/komodor-kaops" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Developer Tools"
     }
